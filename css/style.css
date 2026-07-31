@@ -1,0 +1,439 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    color: #222;
+    background-color: #fff;
+}
+
+nav {
+    background-color: #fff;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #3a7d44;
+    padding: 14px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    display: block;
+    padding: 18px 26px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #000000;
+    text-transform: uppercase;
+}
+
+.banner {
+    padding: 60px 60px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background-image: url(../images/banner.png);
+    background-size: cover;
+    height: 600px;
+    
+}
+
+
+.banner-texto h1 {
+    font-size: 38px;
+    color: #fff;
+    margin-bottom: 14px;
+}
+
+.banner-texto p {
+    font-size: 16px;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.6;
+}
+
+.section {
+    padding: 60px 60px;
+}
+
+.section.cinza {
+    background-color: #f5f5f5;
+}
+
+.section h2 {
+    font-size: 26px;
+    color: #1e5631;
+    margin-bottom: 30px;
+}
+
+.cards-grid {
+    display: flex;
+    gap: 24px;
+}
+
+.card {
+    flex: 1;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-placeholder {
+    width: 100%;
+    height: 180px;
+    background-color: #d9d9d9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: #777;
+}
+
+.card-body {
+    padding: 18px;
+}
+
+.card-body h3 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1e5631;
+    margin-bottom: 8px;
+}
+
+.card-body p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.animais-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.animal-card {
+    padding-top: 20px;
+    width: 30%  ;
+    border-radius: 6px;
+    text-align: center;
+    background-color: white;
+}
+
+.animal-card img {
+    height: 160px;
+    display: block;
+    margin: auto;
+}
+
+.animal-card .animal-placeholder {
+    width: 100%;
+    height: 160px;
+    background-color: #d9d9d9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: #777;
+}
+
+.animal-card .animal-nome {
+    font-size: 15px;
+    font-weight: bold;
+    color: #1e5631;
+    padding: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+table.produtos th {
+    background-color: #3a7d44;
+    color: #fff;
+    padding: 12px 16px;
+    text-align: left;
+}
+
+table.produtos td {
+    padding: 11px 16px;
+    background-color: #f1f1f1;
+    border-bottom: 1px solid #bbb;
+}
+
+table.horarios th {
+    background-color: #3a7d44;
+    color: #fff;
+    padding: 12px 16px;
+    text-align: left;
+}
+
+table.horarios td {
+    padding: 11px 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+table.horarios td {
+    background-color: #f0f0f0;
+}
+
+footer {
+    background-color: #3a7d44;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 30px 60px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.footer-coluna h4 {
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.footer-coluna p {
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 1.8;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.redes-sociais a {
+    color: #fff;
+    font-size: 14px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 16px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #fff;
+    text-align: center;
+}
+
+.page-banner {
+    background-color: #3a7d44;
+    padding: 40px 60px;
+}
+
+.page-banner h1 {
+    font-size: 32px;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.page-banner p {
+    color: rgba(255,255,255,0.85);
+    font-size: 15px;
+}
+
+.contato-form {
+    max-width: 600px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px 12px;
+    background: #fff;
+    outline: none;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.btn-enviar {
+    background-color: #3a7d44;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 12px 32px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+
+/* ============================================
+   RESPONSIVIDADE
+   ============================================ */
+
+/* --- Tablets e telas médias (até 900px) --- */
+@media (max-width: 900px) {
+
+    /* Reduz o respiro lateral das seções */
+    .section,
+    .page-banner {
+        padding: 40px 24px;
+    }
+
+    nav {
+        padding: 0 24px;
+    }
+
+    footer {
+        padding: 30px 24px;
+    }
+
+    /* Banner menor, texto ainda legível */
+    .banner {
+        height: 420px;
+        padding: 40px 24px;
+    }
+
+    .banner-texto h1 {
+        font-size: 30px;
+    }
+
+    /* Cards de serviço empilham em duas colunas */
+    .cards-grid {
+        flex-wrap: wrap;
+    }
+
+    .cards-grid .card {
+        flex: 1 1 calc(50% - 24px);
+    }
+
+    /* Galeria de animais em duas colunas */
+    .animal-card {
+        width: calc(50% - 20px);
+    }
+}
+
+/* --- Celulares (até 600px) --- */
+@media (max-width: 600px) {
+
+    /* Menu passa a ocupar duas linhas, centralizado */
+    nav {
+        flex-direction: column;
+        padding: 12px 16px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul li a {
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+
+    .section,
+    .page-banner {
+        padding: 32px 16px;
+    }
+
+    footer {
+        padding: 24px 16px;
+    }
+
+    /* Banner mais baixo no celular */
+    .banner {
+        height: 340px;
+        padding: 24px 16px;
+    }
+
+    .banner-texto h1 {
+        font-size: 24px;
+    }
+
+    .banner-texto p {
+        font-size: 14px;
+    }
+
+    .section h2 {
+        font-size: 21px;
+        margin-bottom: 20px;
+    }
+
+    /* Cards e animais em coluna única */
+    .cards-grid .card {
+        flex: 1 1 100%;
+    }
+
+    .animal-card {
+        width: 100%;
+    }
+
+    /* Tabelas: fonte menor e rolagem horizontal se precisar */
+    table {
+        font-size: 13px;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    table.produtos th,
+    table.produtos td,
+    table.horarios th,
+    table.horarios td {
+        padding: 9px 10px;
+    }
+
+    /* Footer em coluna única */
+    .footer-top {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    /* Formulário e botão ocupam a largura toda */
+    .contato-form {
+        max-width: 100%;
+    }
+
+    .btn-enviar {
+        width: 100%;
+        padding: 14px;
+    }
+}
